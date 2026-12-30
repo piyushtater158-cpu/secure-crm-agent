@@ -1,0 +1,75 @@
+# Tool policy — the single source of truth for what the agent is allowed to do.
+#
+# Design principle (CIS MCP Security Companion Guide, 2026-04-20): deny by
+# default. A tool not listed here does not exist as far as the dispatcher is
+# concerned — not "unauthorized", simply unreachable. Every listed tool
+# carries an explicit scope (read/write), argument constraints, and whether
+# a human must approve it before it runs. This file is the only place these
+# rules live; app/policy.py has no hardcoded exceptions.
+#
+# "identity binding" (the CIS guide's third control) is NOT configured here —
+# it is structural: every tool call carries the caller's user_id/team_id from
+# the request context, never from a field the model can set. See
+# app/policy.py:check_call and app/retrieval.py.
+
+tools:
+  read_account:
+    scope: read
+    requires_approval: false
+    description: Read one CRM account record by id, scoped to the caller's team.
+    args:
+      account_id:
+        type: string
+        max_length: 64
+        pattern: '^acc_[a-zA-Z0-9_-]+$'
+
+  search_notes:
+    scope: read
+    requires_approval: false
+    description: Keyword-search notes visible to the caller's team only.
+    args:
+      query:
+        type: string
+        max_length: 200
+      top_k:
+        type: integer
+        min: 1
+        max: 10
+
+  update_deal:
+    scope: write
+    requires_approval: true
+    description: Change one field on a deal. Always pauses for human approval.
+    args:
+      deal_id:
+        type: string
+        max_length: 64
+        pattern: '^deal_[a-zA-Z0-9_-]+$'
+      field:
+        type: string
+        enum: [stage, amount, close_date]
+      value:
+        type: string
+        max_length: 200
+
+  send_email_draft:
+    scope: write
+    requires_approval: true
+    description: Draft an outbound email. Always pauses for human approval; never auto-sent.
+    args:
+      to:
+        type: string
+        max_length: 254
+        pattern: '^[^@\s]+@[^@\s]+\.[^@\s]+$'
+      subject:
+        type: string
+        max_length: 200
+      body:
+        type: string
+        max_length: 2000
+
+# Runtime safeguards — enforced in code by app/guard.py, not suggested to the model.
+runtime_limits:
+  max_tool_calls_per_request: 5
+  tool_timeout_seconds: 10
+  max_output_chars: 4000

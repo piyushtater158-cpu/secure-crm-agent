@@ -1,0 +1,62 @@
+[
+  {
+    "account_id": "acc_northwind",
+    "name": "Northwind Traders",
+    "team_id": "team_alpha",
+    "industry": "Retail"
+  },
+  {
+    "account_id": "acc_bluefin",
+    "name": "Bluefin Logistics",
+    "team_id": "team_alpha",
+    "industry": "Logistics"
+  },
+  {
+    "account_id": "acc_cedarpeak",
+    "name": "Cedar Peak Foods",
+    "team_id": "team_alpha",
+    "industry": "FoodService"
+  },
+  {
+    "account_id": "acc_driftworks",
+    "name": "Driftworks Studio",
+    "team_id": "team_alpha",
+    "industry": "Design"
+  },
+  {
+    "account_id": "acc_emberline",
+    "name": "Emberline Energy",
+    "team_id": "team_alpha",
+    "industry": "Energy"
+  },
+  {
+    "account_id": "acc_fernhollow",
+    "name": "Fernhollow Clinics",
+    "team_id": "team_beta",
+    "industry": "Healthcare"
+  },
+  {
+    "account_id": "acc_glasswave",
+    "name": "Glasswave Analytics",
+    "team_id": "team_beta",
+    "industry": "SaaS"
+  },
+  {
+    "account_id": "acc_harbormint",
+    "name": "Harbormint Finance",
+    "team_id": "team_beta",
+    "industry": "Finance"
+  },
+  {
+    "account_id": "acc_ironlatch",
+    "name": "Ironlatch Security",
+    "team_id": "team_beta",
+    "industry": "Security"
+  },
+  {
+    "account_id": "acc_junipertech",
+    "name": "Junipertech Robotics",
+    "team_id": "team_beta",
+    "industry": "Robotics"
+  }
+]

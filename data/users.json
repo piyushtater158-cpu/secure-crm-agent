@@ -1,0 +1,22 @@
+[
+  {
+    "user_id": "user_asha",
+    "name": "Asha Rao",
+    "team_id": "team_alpha"
+  },
+  {
+    "user_id": "user_ben",
+    "name": "Ben Okafor",
+    "team_id": "team_alpha"
+  },
+  {
+    "user_id": "user_cleo",
+    "name": "Cleo Martins",
+    "team_id": "team_beta"
+  },
+  {
+    "user_id": "user_devi",
+    "name": "Devi Shankar",
+    "team_id": "team_beta"
+  }
+]

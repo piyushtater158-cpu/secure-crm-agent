@@ -1,0 +1,98 @@
+[
+  {
+    "deal_id": "deal_001",
+    "account_id": "acc_northwind",
+    "team_id": "team_alpha",
+    "stage": "closed_won",
+    "amount": 42000,
+    "close_date": "2027-01-15"
+  },
+  {
+    "deal_id": "deal_002",
+    "account_id": "acc_bluefin",
+    "team_id": "team_alpha",
+    "stage": "proposal",
+    "amount": 18500,
+    "close_date": "2027-02-01"
+  },
+  {
+    "deal_id": "deal_003",
+    "account_id": "acc_cedarpeak",
+    "team_id": "team_alpha",
+    "stage": "closed_won",
+    "amount": 9200,
+    "close_date": "2026-12-10"
+  },
+  {
+    "deal_id": "deal_004",
+    "account_id": "acc_driftworks",
+    "team_id": "team_alpha",
+    "stage": "discovery",
+    "amount": 5400,
+    "close_date": "2027-03-01"
+  },
+  {
+    "deal_id": "deal_005",
+    "account_id": "acc_emberline",
+    "team_id": "team_alpha",
+    "stage": "negotiation",
+    "amount": 76000,
+    "close_date": "2027-01-28"
+  },
+  {
+    "deal_id": "deal_006",
+    "account_id": "acc_northwind",
+    "team_id": "team_alpha",
+    "stage": "discovery",
+    "amount": 3100,
+    "close_date": "2027-04-01"
+  },
+  {
+    "deal_id": "deal_007",
+    "account_id": "acc_fernhollow",
+    "team_id": "team_beta",
+    "stage": "proposal",
+    "amount": 61000,
+    "close_date": "2027-02-14"
+  },
+  {
+    "deal_id": "deal_008",
+    "account_id": "acc_glasswave",
+    "team_id": "team_beta",
+    "stage": "closed_won",
+    "amount": 124000,
+    "close_date": "2026-11-30"
+  },
+  {
+    "deal_id": "deal_009",
+    "account_id": "acc_harbormint",
+    "team_id": "team_beta",
+    "stage": "negotiation",
+    "amount": 38000,
+    "close_date": "2027-01-20"
+  },
+  {
+    "deal_id": "deal_010",
+    "account_id": "acc_ironlatch",
+    "team_id": "team_beta",
+    "stage": "discovery",
+    "amount": 15750,
+    "close_date": "2027-03-15"
+  },
+  {
+    "deal_id": "deal_011",
+    "account_id": "acc_junipertech",
+    "team_id": "team_beta",
+    "stage": "proposal",
+    "amount": 54200,
+    "close_date": "2027-02-28"
+  },
+  {
+    "deal_id": "deal_012",
+    "account_id": "acc_fernhollow",
+    "team_id": "team_beta",
+    "stage": "closed_lost",
+    "amount": 22000,
+    "close_date": "2026-12-01"
+  }
+]
