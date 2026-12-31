@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <rect x="0" y="0" width="1200" height="300" fill="#0d1117"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#3fb950"/>
+  <rect x="0" y="294" width="1200" height="6" fill="#3fb950"/>
+
+  <text x="60" y="95" font-family="monospace" font-size="44" font-weight="bold" fill="#e6edf3">Secure CRM Agent</text>
+  <text x="60" y="130" font-family="monospace" font-size="18" fill="#7d8590">A CRM assistant that stays safe even when the model is fully jailbroken.</text>
+
+  <text x="60" y="175" font-family="monospace" font-size="15" fill="#58a6ff">deny-by-default allowlist</text>
+  <text x="60" y="200" font-family="monospace" font-size="15" fill="#58a6ff">human-approved writes, always</text>
+  <text x="60" y="225" font-family="monospace" font-size="15" fill="#58a6ff">hash-chained tamper-evident audit log</text>
+
+  <text x="620" y="175" font-family="monospace" font-size="15" fill="#d2a8ff">team-scoped RAG access control</text>
+  <text x="620" y="200" font-family="monospace" font-size="15" fill="#d2a8ff">forced-compliance injection tests</text>
+  <text x="620" y="225" font-family="monospace" font-size="15" fill="#d2a8ff">2-model / 2-prompt eval, real numbers</text>
+
+  <text x="60" y="270" font-family="monospace" font-size="14" fill="#56d364">36 tests passing  ·  block rate 100% among attempts  ·  local-only, zero API keys</text>
+</svg>
